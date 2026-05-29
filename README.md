@@ -54,4 +54,15 @@ Total skills: 75
 
 This repository is agent-agnostic and MCP-agnostic. These skills can be plugged into any capable agent runtime and connected to any compliant MCP server or equivalent data integration layer.
 
+## Agent Runtime Compatibility
+
+These skills are designed to work across different agent environments, including:
+
+- Claude
+- ChatGPT
+- Perplexity
+- LangGraph-based agents
+
+They can also be integrated into custom in-house agent runtimes.
+
 
