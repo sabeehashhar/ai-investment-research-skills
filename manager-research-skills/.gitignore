@@ -1,0 +1,5 @@
+# Provider adapter files for licensed data vendors
+# These files contain vendor-specific field IDs and API schemas
+# that may be subject to licensing restrictions.
+# Keep in a private repo or distribute only to teams with appropriate data licenses.
+_providers-internal/
